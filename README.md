@@ -1,6 +1,6 @@
 # WASH vulnerability in Bangladesh: first study
 
-A district-level assessment of water, sanitation and hygiene (WASH) conditions in Bangladesh using MICS 2019, completed in December 2025. It led to my B.S. project, [District-level WASH vulnerability in Bangladesh](https://github.com/Jokhrof-Doha/BS_Project), which uses a revised set of indicators. Please cite that one.
+A district-level assessment of water, sanitation and hygiene (WASH) conditions in Bangladesh using MICS 2019, completed in December 2025. It led to my B.S. project, [District-level WASH vulnerability in Bangladesh](https://github.com/Jokhrof-Doha/wash-districts-bangladesh), which uses a revised set of indicators. Please cite that one.
 
 ## What it does
 
